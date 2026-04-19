@@ -1,0 +1,7 @@
+pandas
+pyarrow
+beautifulsoup4
+requests
+playwright
+duckdb
+dbt-duckdb
